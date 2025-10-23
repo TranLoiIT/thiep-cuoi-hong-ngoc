@@ -10,9 +10,9 @@ import ModalCustom from "../components/Modal";
 import ViewImage from "../components/ViewImage";
 
 const location_trai =
-  "https://www.google.com/maps/dir//20.8403879,105.8567249/@20.8403249,105.8564212,66m/data=!3m1!1e3?hl=vi-VN&entry=ttu&g_ep=EgoyMDI1MDIxMi4wIKXMDSoASAFQAw%3D%3D";
+  "https://www.google.com/maps/place/20%C2%B052'07.1%22N+105%C2%B049'16.3%22E/@20.8685557,105.8210039,93m/data=!3m1!1e3!4m4!3m3!8m2!3d20.8686295!4d105.8212051?entry=ttu&g_ep=EgoyMDI1MTAyMC4wIKXMDSoASAFQAw%3D%3D";
 const location_gai =
-  "https://www.google.com/maps/dir//20.855473,105.8345393/@20.8554689,105.834603,66m/data=!3m1!1e3?hl=vi-VN&entry=ttu&g_ep=EgoyMDI1MDIxMi4wIKXMDSoASAFQAw%3D%3D";
+  "https://www.google.com/maps/place/20%C2%B051'19.7%22N+105%C2%B049'41.3%22E/@20.855483,105.828143,1054m/data=!3m2!1e3!4b1!4m4!3m3!8m2!3d20.855483!4d105.828143?entry=ttu&g_ep=EgoyMDI1MTAyMC4wIKXMDSoASAFQAw%3D%3D";
 
 const Index = () => {
   const { query } = useRouter();
@@ -132,7 +132,7 @@ const Index = () => {
               className="text-center text-[30px] ms-madi"
               data-aos-delay="100"
             >
-              Trần Lợi & Thu Cúc
+              Mạnh Hùng & Hồng Ngọc
             </div>
             <div
               data-aos="fade-up"
@@ -148,12 +148,12 @@ const Index = () => {
             >
               <div className="w-[80%] flex items-center px-6">
                 <div className="px-2 text-[20px] leading-[24px] w-[35%] domine font-medium">
-                  <div>13:00</div>
-                  <div>Chủ Nhật</div>
+                  <div>14:30</div>
+                  <div>Thứ 5</div>
                 </div>
                 <div className="border-r border-solid border-black h-[42px] opacity-70" />
                 <div className="flex justify-end items-center w-[65%] gap-5">
-                  <div className="text-[36px] domine font-medium">23.03</div>
+                  <div className="text-[36px] domine font-medium">30.10</div>
                   <div className="text-[20px] leading-[24px] domine font-medium">
                     <div>20</div>
                     <div>25</div>
@@ -161,7 +161,7 @@ const Index = () => {
                 </div>
               </div>
               <div className="flex justify-center items-center mt-1 italic text-gray-700">
-                (Ngày 24 Tháng 03 Năm Ất Tỵ )
+                (Ngày 10 Tháng 09 Năm Ất Tỵ )
               </div>
             </div>
 
@@ -203,14 +203,14 @@ const Index = () => {
                   Nhà trai
                 </div>
                 <div className="uppercase text-[16px] font-bold redditSansCondensed">
-                  Ông: Trần Mạnh Thắng
+                  Ông: Nguyễn Văn Đát
                 </div>
                 <div className="uppercase text-[16px] font-bold redditSansCondensed">
-                  Bà: Tạ Thị Cơ
+                  {/* Bà: Tạ Thị Cơ */}
                 </div>
                 <div className="mt-5 text-center">
                   <p className="italic text-gray-700">Chú Rể</p>
-                  <p className="text-[36px] ms-madi">Trần Lợi</p>
+                  <p className="text-[36px] ms-madi">Mạnh Hùng</p>
                 </div>
               </div>
               <div
@@ -222,14 +222,14 @@ const Index = () => {
                   Nhà gái
                 </div>
                 <div className="uppercase text-[16px] font-bold redditSansCondensed">
-                  Ông: Đàm Viết Phú
+                  Ông: Phạm Văn Hùng
                 </div>
                 <div className="uppercase text-[16px] font-bold redditSansCondensed">
-                  Bà: Phạm Thị Yến
+                  Bà: Dương Thị Hoàn
                 </div>
                 <div className="mt-5 text-center">
                   <p className="italic text-gray-700">Cô Dâu</p>
-                  <p className="text-[36px] ms-madi">Thu Cúc</p>
+                  <p className="text-[36px] ms-madi">Hồng Ngọc</p>
                 </div>
               </div>
               <div
@@ -254,7 +254,7 @@ const Index = () => {
                   Thư Mời
                 </div>
                 <p className="uppercase text-[14px]">
-                  Tham dự lễ thành hôn của Trần Lợi & Thu Cúc
+                  Tham dự lễ thành hôn của Mạnh Hùng & Hồng Ngọc
                 </p>
               </div>
               <div className="flex justify-start items-center gap-2 mt-5">
@@ -288,14 +288,19 @@ const Index = () => {
                     <div className="uppercase font-bold text-[20px]">
                       Tiệc cưới nhà Trai
                     </div>
-                    <div className="text-gray-700">Thứ 7 | 17H00</div>
+                    <div className="text-gray-700">Thứ 5 | 10H00</div>
                     <div className="font-medium text-[20px]">
-                      2 2 . 0 3 . 2 0 2 5
+                      3 0 . 1 0 . 2 0 2 5
                     </div>
                     <div className="text-gray-700 italic mb-4">
-                      (Tức Ngày 23 Tháng 02 Năm Ất Tỵ)
+                      (Tức Ngày 10 Tháng 09 Năm Ất Tỵ)
                     </div>
                     <div className="flex flex-col justify-center items-center gap-1">
+                      {/* <img
+                        className="w-[90%]"
+                        src="/images/QR-C.png"
+                        alt="location"
+                      /> */}
                       <div
                         onClick={() => setModal("nam")}
                         className="bg-[#d9c9aa] rounded-lg w-4/5 py-[6px] text-sm font-medium cursor-pointer uppercase"
@@ -319,14 +324,19 @@ const Index = () => {
                     <div className="uppercase font-bold text-[20px]">
                       Tiệc cưới nhà gái
                     </div>
-                    <div className="text-gray-700">Chủ Nhật | 10H30</div>
+                    <div className="text-gray-700">Thứ 5 | 10H00</div>
                     <div className="font-medium text-[20px]">
-                      2 3 . 0 3 . 2 0 2 5
+                      3 0 . 1 0 . 2 0 2 5
                     </div>
                     <div className="text-gray-700 italic mb-4">
-                      (Tức Ngày 24 Tháng 02 Năm Ất Tỵ)
+                      (Tức Ngày 10 Tháng 09 Năm Ất Tỵ)
                     </div>
                     <div className="flex flex-col justify-center items-center gap-1">
+                      {/* <img
+                        className="w-[90%]"
+                        src="/images/QR-V.png"
+                        alt="location"
+                      /> */}
                       <div
                         onClick={() => setModal("nu")}
                         className="bg-[#d9c9aa] rounded-lg w-4/5 py-[6px] text-sm font-medium cursor-pointer uppercase"
@@ -357,7 +367,7 @@ const Index = () => {
                       Save the date
                     </div>
                     <div className="text-[16px] leading-[16px] domine font-medium uppercase">
-                      Tháng 3 - 2025
+                      Tháng 10 - 2025
                     </div>
                     {/* imgae lịch */}
 
@@ -418,8 +428,8 @@ const Index = () => {
                       {/* <div className="uppercase font-medium bodoniModa">Tân Gia nhà trai</div> */}
                       <div className="text-[15px] font-normal">
                         {location === "nam"
-                          ? "Gia Khánh- Nguyễn Trãi -Thường Tín - Hà Nội"
-                          : "Ngọc Động - Tiền Phong -Thường Tín - Hà Nội"}
+                          ? "Số 34 - Ngõ Cái - Thôn Dư Dụ - Xã Tam Hưng - Hà Nội"
+                          : "Số 10 - Đội 3 - Tiền Phong -Thường Tín - Hà Nội"}
                       </div>
                     </div>
                   </div>
@@ -494,7 +504,7 @@ const Index = () => {
                   <img
                     data-aos="fade-up"
                     data-aos-delay="300"
-                    src="/images/15.JPG"
+                    src="/images/15.jpg"
                     alt="1"
                     onClick={() => setIsPriview(15)}
                   />
@@ -584,7 +594,7 @@ const Index = () => {
             </div>
           </div>
 
-          <CountdownTimer targetDate="2025-03-24T13:00:00" />
+          <CountdownTimer targetDate="2025-10-30T14:30:00" />
           {
             isPriviewImg && <ViewImage initialIndex={isPriviewImg - 1} _onClose={() => setIsPriview(null)} />
           }

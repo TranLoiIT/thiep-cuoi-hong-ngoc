@@ -50,22 +50,22 @@ const ModalCustom = ({
   }, []);
 
   const onFinish = async (data: any) => {
-    fetch("https://67bd3236321b883e790b868f.mockapi.io/api/wishes", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        house,
-        ...data,
-      }),
-    })
-      .then((response) => response.json())
-      .then((result: any) => {
-        // console.log("Data saved:", result);
-        if (result.id) {
+    // fetch("https://67bd3236321b883e790b868f.mockapi.io/api/wishes", {
+    //   method: "POST",
+    //   headers: { "Content-Type": "application/json" },
+    //   body: JSON.stringify({
+    //     house,
+    //     ...data,
+    //   }),
+    // })
+    //   .then((response) => response.json())
+    //   .then((result: any) => {
+    //     // console.log("Data saved:", result);
+    //     if (result.id) {
           setSuccess(true);
-        }
-      })
-      .catch((error) => console.error("Error saving data:", error));
+    //     }
+    //   })
+    //   .catch((error) => console.error("Error saving data:", error));
   };
 
   return (
@@ -76,7 +76,7 @@ const ModalCustom = ({
           ref={modalRef}
           id="box-modal"
           className="bg-white rounded-2xl relative pb-5 px-5 pt-12 lg:w-1/2 w-[90%]"
-          style={{ minHeight: showQR ? "90%" : "60%" }}
+          style={{ minHeight: showQR ? "70%" : "50%" }}
         >
           <div
             onClick={() => onClose()}
@@ -85,12 +85,12 @@ const ModalCustom = ({
             X
           </div>
           {showQR ? (
-            <div className="absolute inset-x-0 inset-y-0">
+            <div className="absolute inset-x-0 inset-y-0 flex items-center">
               <img
                 src={
-                  house === "nam" ? "/images/qr-ck.jfif" : "/images/qr-vo.jfif"
+                  house === "nam" ? "/images/QR-C.png" : "/images/QR-V.png"
                 }
-                className="h-full rounded-2xl object-cover w-full"
+                className="rounded-2xl object-cover w-full"
               />
             </div>
           ) : (
@@ -98,7 +98,7 @@ const ModalCustom = ({
               {success ? (
                 <div className="absolute inset-x-0 inset-y-0">
                   <img
-                    src="/images/6.jpg"
+                    src="/images/8.jpg"
                     className="h-full rounded-2xl sm:object-cover object-top object-fill w-full opacity-50"
                   />
                   <div className="absolute z-20 inset-x-0 inset-y-0 flex items-center">
